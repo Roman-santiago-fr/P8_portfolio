@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  background: #0a0a09;
+  color: #fafaf9;
+}
+
+.skills {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.skills h2 {
+  margin: 0;
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.skills .lead {
+  max-width: 640px;
+  margin: 14px 0 36px;
+  color: #a8a8a4;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skills-list article {
+  padding: 30px 26px 18px;
+  border: 1px solid #2b2b29;
+  border-radius: 18px;
+}
+
+.skills-list h3 {
+  margin: 0 0 14px;
+  padding-bottom: 13px;
+  border-bottom: 3px solid #fafaf9;
+  font-size: 31px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.skills-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 46px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.level {
+  display: flex;
+  gap: 5px;
+  color: #a8a8a4;
+}
+
+.level img {
+  width: 23px;
+  height: 23px;
+}
+
+.level .icon-off {
+  opacity: 0.2;
+  filter: grayscale(1);
+}
+
+@media (max-width: 900px) {
+  .skills h2 {
+    font-size: 34px;
+  }
+
+  .skills-list {
+    grid-template-columns: 1fr;
+  }
+}
