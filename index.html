@@ -136,34 +136,55 @@
       </section>
       <section class="projects">
         <h2>Projets</h2>
-        <p class="lead">Mes deux projets en ligne, puis ceux de ma formation, dont le code est sur mon <a href="https://github.com/Roman-santiago-fr">GitHub</a>.</p>
+        <p class="lead">Mon projet en ligne, puis ceux de ma formation, dont le code est sur mon <a href="https://github.com/Roman-santiago-fr">GitHub</a>.</p>
         <div class="projects-carousel">
           <button class="arrow-prev" type="button" aria-label="Projet précédent">←</button>
           <div class="projects-list">
             <article>
-              <h3>Swayp</h3>
-              <p>Des témoignages pour trouver sa voie, ses études ou un nouveau métier. Le site est fait avec Django et tourne sur mon propre serveur Linux.</p>
-              <a href="https://swayp.eu">Voir le site</a>
-            </article>
-            <article>
-              <h3>DECP Services</h3>
-              <p>Une application pour un artisan chauffagiste : on remplit l'attestation d'entretien dans un formulaire, elle est mise en page en PDF puis envoyée par e-mail.</p>
+              <div class="project-content">
+                <div>
+                  <h3>DECP Services</h3>
+                  <p>Une application pour un artisan chauffagiste : on remplit l'attestation d'entretien dans un formulaire, elle est mise en page en PDF puis envoyée par e-mail.</p>
+                </div>
+                <img class="project-image" src="images/decp.svg" alt="">
+              </div>
               <span class="private">Application privée</span>
             </article>
             <article>
-              <h3>Kasa</h3>
-              <p>Une application de location immobilière à plusieurs pages, adaptée au mobile, faite avec React et Sass.</p>
-              <a href="https://github.com/Roman-santiago-fr">Voir mon GitHub</a>
+              <div class="project-content">
+                <div>
+                  <h3>Kasa</h3>
+                  <p>Une application de location immobilière à plusieurs pages, adaptée au mobile, faite avec React et Sass.</p>
+                </div>
+                <img class="project-image" src="images/kasa.svg" alt="">
+              </div>
+              <a class="project-link" href="https://github.com/Roman-santiago-fr" aria-label="Voir Kasa sur mon GitHub">
+                <img src="images/github.svg" alt="">
+              </a>
             </article>
             <article>
-              <h3>Sophie Bluel</h3>
-              <p>Le portfolio d'une architecte en JavaScript, dont le contenu est chargé depuis un back-end.</p>
-              <a href="https://github.com/Roman-santiago-fr">Voir mon GitHub</a>
+              <div class="project-content">
+                <div>
+                  <h3>Sophie Bluel</h3>
+                  <p>Le portfolio d'une architecte en JavaScript, dont le contenu est chargé depuis un back-end.</p>
+                </div>
+                <img class="project-image" src="images/sophie-bluel.svg" alt="">
+              </div>
+              <a class="project-link" href="https://github.com/Roman-santiago-fr" aria-label="Voir Sophie Bluel sur mon GitHub">
+                <img src="images/github.svg" alt="">
+              </a>
             </article>
             <article>
-              <h3>Booki</h3>
-              <p>La page d'accueil d'une agence de voyage en HTML et CSS, sur ordinateur, tablette et mobile.</p>
-              <a href="https://github.com/Roman-santiago-fr">Voir mon GitHub</a>
+              <div class="project-content">
+                <div>
+                  <h3>Booki</h3>
+                  <p>La page d'accueil d'une agence de voyage en HTML et CSS, sur ordinateur, tablette et mobile.</p>
+                </div>
+                <img class="project-image" src="images/booki.svg" alt="">
+              </div>
+              <a class="project-link" href="https://github.com/Roman-santiago-fr" aria-label="Voir Booki sur mon GitHub">
+                <img src="images/github.svg" alt="">
+              </a>
             </article>
           </div>
           <button class="arrow-next" type="button" aria-label="Projet suivant">→</button>
@@ -173,17 +194,6 @@
         <h2>Parcours</h2>
         <div class="experience-list">
           <article>
-            <h3>Swayp</h3>
-            <span class="tag">Projet perso</span>
-            <p class="date">2026 - Aujourd'hui</p>
-            <p class="job-title">Créateur du site</p>
-            <p>Un site de témoignages pour trouver sa voie, ses études ou un nouveau métier.</p>
-            <ul>
-              <li>Mettre en ligne et gérer le site sur un serveur Linux avec Nginx</li>
-              <li>Bloquer les robots et protéger la page de connexion</li>
-            </ul>
-          </article>
-          <article>
             <h3>DECP Services</h3>
             <span class="tag">Projet client</span>
             <p class="date">Décembre 2026 - Aujourd'hui</p>
@@ -191,7 +201,7 @@
             <p>Une application qui crée et envoie les attestations d'entretien d'un artisan chauffagiste.</p>
             <ul>
               <li>Définir le besoin et relire le code avant chaque mise en ligne</li>
-              <li>Mettre en ligne l'application sur le même serveur que Swayp</li>
+              <li>Mettre en ligne l'application sur un serveur Linux avec Nginx</li>
             </ul>
           </article>
           <article>
